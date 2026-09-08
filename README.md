@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Luan 👋
 
-<!--
-**luanmaliqi-dev/luanmaliqi-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science & History, University of Basel (Bachelor's, 2026)
 
-Here are some ideas to get you started:
+I'm interested in the intersection of analysis and technology, from data
+preparation through process analysis to implementation. Currently looking
+for opportunities in IT analysis, consulting, and audit.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [epidemic-estim](https://github.com/luanmaliqi-dev/epidemic-estim) – Python
+  reimplementation of the Cori et al. (2013) method for estimating the
+  time-varying reproduction number R_t, validated against EpiEstim
+
+📫 l.maliqi@windowslive.com
