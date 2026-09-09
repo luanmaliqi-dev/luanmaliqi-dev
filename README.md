@@ -4,7 +4,7 @@ Computer Science & History, University of Basel (Bachelor's, 2026)
 
 I'm interested in the intersection of analysis and technology, from data
 preparation through process analysis to implementation. Currently looking
-for opportunities in IT analysis, consulting, and audit.
+for opportunities in IT and consulting.
 
 **Projects**
 - [epidemic-estim](https://github.com/luanmaliqi-dev/epidemic-estim) – Python
